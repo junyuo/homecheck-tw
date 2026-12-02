@@ -1,7 +1,7 @@
 {
   "schemaVersion": "2.0.0",
-  "dataVersion": "production-2026-11-22",
-  "generatedAt": "2026-11-22T06:54:13.607Z",
+  "dataVersion": "production-2026-12-02",
+  "generatedAt": "2026-12-02T21:37:10.659Z",
   "mode": "production",
   "coverage": {
     "cities": [
@@ -62,9 +62,9 @@
   },
   "sources": {
     "actual-price": {
-      "version": "price-2026-11-22",
-      "updatedAt": "2026-11-22T06:54:13.608Z",
-      "recordCount": 216052,
+      "version": "price-2026-12-02",
+      "updatedAt": "2026-12-02T21:37:10.661Z",
+      "recordCount": 213977,
       "coverage": {
         "cities": [
           "taipei",
@@ -123,15 +123,15 @@
         ]
       },
       "downloadUrl": "https://data.gov.tw/dataset/25119",
-      "sha256": "ad762be7364356fdcbfcbf521336807ebc97cfa3d0b7f23c6acc61f77286a779",
-      "matchingRate": 0.9941698608957339,
+      "sha256": "8be2d9788dc0ff9ba86dd3922a3ecd4299dd38998bc1dbe8704397a00dbcb0d7",
+      "matchingRate": 0.9942152753900624,
       "excluded": {
-        "nonResidentialTarget": 60372,
-        "unsupportedBuilding": 55101,
-        "outsideWindow": 68227,
-        "invalidCoreFields": 5715,
-        "ambiguousAddress": 95,
-        "unmatchedAddress": 1172,
+        "nonResidentialTarget": 60214,
+        "unsupportedBuilding": 55105,
+        "outsideWindow": 70420,
+        "invalidCoreFields": 5661,
+        "ambiguousAddress": 94,
+        "unmatchedAddress": 1151,
         "outOfBounds": 0
       },
       "files": [
@@ -368,19 +368,19 @@
       ],
       "id": "actual-price",
       "status": "official",
-      "attemptedAt": "2026-11-22T06:54:13.607Z",
+      "attemptedAt": "2026-12-02T21:37:10.659Z",
       "lastAttempt": {
         "status": "success",
         "message": "下載、schema 與品質檢查通過"
       },
-      "metadataCheckedAt": "2026-11-22T06:54:13.607Z",
+      "metadataCheckedAt": "2026-12-02T21:37:10.659Z",
       "validUntil": null,
       "qualityGates": {
         "automated": {
           "status": "passed",
           "adapterVersion": "price-v1",
-          "checkedAt": "2026-11-22T06:54:13.607Z",
-          "datasetSha256": "4cac7c9685141c118ef605911bf646c11738e591baf3b288630b1f3bd97d706d"
+          "checkedAt": "2026-12-02T21:37:10.659Z",
+          "datasetSha256": "6d87e8edc5af67027b48889ae5d6d2e1fc789679f82ed9ceebd6d704ff926afa"
         },
         "manualAudit": {
           "status": "passed",
