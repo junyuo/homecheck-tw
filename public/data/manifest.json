@@ -1,7 +1,7 @@
 {
   "schemaVersion": "2.0.0",
-  "dataVersion": "production-2026-12-02",
-  "generatedAt": "2026-12-02T21:37:10.659Z",
+  "dataVersion": "production-2026-12-04",
+  "generatedAt": "2026-12-04T13:33:37.090Z",
   "mode": "production",
   "coverage": {
     "cities": [
@@ -1023,8 +1023,8 @@
       }
     },
     "metro": {
-      "version": "metro-2026-11-04",
-      "updatedAt": "2026-11-04T07:30:49.120Z",
+      "version": "metro-2026-12-04",
+      "updatedAt": "2026-12-04T13:33:37.091Z",
       "recordCount": 110,
       "coverage": {
         "cities": [
@@ -1126,20 +1126,20 @@
       ],
       "id": "metro",
       "status": "official",
-      "attemptedAt": "2026-11-04T07:30:49.118Z",
+      "attemptedAt": "2026-12-04T13:33:37.090Z",
       "lastAttempt": {
         "status": "success",
         "message": "下載、schema 與品質檢查通過"
       },
-      "metadataCheckedAt": "2026-11-04T07:30:49.118Z",
+      "metadataCheckedAt": "2026-12-04T13:33:37.090Z",
       "validUntil": null
     },
     "rail": {
       "id": "rail",
       "status": "unavailable",
-      "version": "rail-2026-11-04",
-      "updatedAt": "2026-11-04T07:30:49.120Z",
-      "attemptedAt": "2026-11-04T07:30:49.118Z",
+      "version": "rail-2026-12-04",
+      "updatedAt": "2026-12-04T13:33:37.091Z",
+      "attemptedAt": "2026-12-04T13:33:37.090Z",
       "recordCount": 29,
       "coverage": {
         "cities": [
@@ -1245,13 +1245,13 @@
         "new-taipei/wanli/facilities/rail.geojson",
         "new-taipei/wulai/facilities/rail.geojson"
       ],
-      "metadataCheckedAt": "2026-11-04T07:30:49.118Z",
+      "metadataCheckedAt": "2026-12-04T13:33:37.090Z",
       "validUntil": null,
       "qualityGates": {
         "automated": {
           "status": "passed",
           "adapterVersion": "rail-v1",
-          "checkedAt": "2026-11-04T07:30:49.118Z",
+          "checkedAt": "2026-12-04T13:33:37.090Z",
           "datasetSha256": "fd64b0fb02b23951f4d484d42f5f502614b50182a21a86658ae6ad40b4b4a5b5"
         },
         "manualAudit": {
@@ -1287,10 +1287,10 @@
     "bus-new-taipei": {
       "id": "bus-new-taipei",
       "status": "official",
-      "version": "bus-new-taipei-2026-11-04",
-      "updatedAt": "2026-11-04T07:30:49.120Z",
-      "attemptedAt": "2026-11-04T07:30:49.118Z",
-      "recordCount": 1336,
+      "version": "bus-new-taipei-2026-12-04",
+      "updatedAt": "2026-12-04T13:33:37.091Z",
+      "attemptedAt": "2026-12-04T13:33:37.090Z",
+      "recordCount": 133,
       "coverage": {
         "cities": [
           "new-taipei"
@@ -1328,11 +1328,11 @@
         ]
       },
       "downloadUrl": "https://data.ntpc.gov.tw/datasets/34b402a8-53d9-483d-9406-24a682c2d6dc",
-      "sha256": "93f25db96b305890d7f7546b005195b42a3f8e0d15761c11a2633af1747b128d",
+      "sha256": "5cbee34b48428c851c6597d3c93a132ac40f8a547dc85870fcb580b2c3a26b17",
       "matchingRate": null,
       "excluded": {
-        "invalidOrUnassigned": 16405,
-        "duplicateRouteStops": 2036
+        "invalidOrUnassigned": 1995,
+        "duplicateRouteStops": 45
       },
       "lastAttempt": {
         "status": "success",
@@ -1369,7 +1369,7 @@
         "new-taipei/wanli/facilities/bus-new-taipei.geojson",
         "new-taipei/wulai/facilities/bus-new-taipei.geojson"
       ],
-      "metadataCheckedAt": "2026-11-04T07:30:49.118Z",
+      "metadataCheckedAt": "2026-12-04T13:33:37.090Z",
       "validUntil": null
     },
     "school": {
