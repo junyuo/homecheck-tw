@@ -1,7 +1,7 @@
 {
   "schemaVersion": "2.0.0",
-  "dataVersion": "production-2026-12-04",
-  "generatedAt": "2026-12-04T13:33:37.090Z",
+  "dataVersion": "production-2026-12-05",
+  "generatedAt": "2026-12-05T09:00:30.448Z",
   "mode": "production",
   "coverage": {
     "cities": [
@@ -1477,7 +1477,7 @@
       ],
       "id": "school",
       "status": "failed",
-      "attemptedAt": "2026-11-05T07:54:34.397Z",
+      "attemptedAt": "2026-12-05T09:00:30.448Z",
       "lastAttempt": {
         "status": "failed",
         "message": "junior 最新學年度 115，預期 114"
@@ -1511,9 +1511,9 @@
     "medical": {
       "id": "medical",
       "status": "official",
-      "version": "medical-2026-11-05",
-      "updatedAt": "2026-11-05T07:54:34.398Z",
-      "attemptedAt": "2026-11-05T07:54:34.397Z",
+      "version": "medical-2026-12-05",
+      "updatedAt": "2026-12-05T09:00:30.449Z",
+      "attemptedAt": "2026-12-05T09:00:30.448Z",
       "recordCount": 64,
       "coverage": {
         "cities": [
@@ -1620,14 +1620,14 @@
         "new-taipei/wanli/facilities/medical.geojson",
         "new-taipei/wulai/facilities/medical.geojson"
       ],
-      "metadataCheckedAt": "2026-11-05T07:54:34.397Z",
+      "metadataCheckedAt": "2026-12-05T09:00:30.448Z",
       "validUntil": null,
       "qualityGates": {
         "automated": {
           "status": "passed",
           "adapterVersion": "facilities-v1",
-          "checkedAt": "2026-11-05T07:54:34.397Z",
-          "datasetSha256": "cfb0120becb4b0321fbf6a1a2b117a93da857847ba60dae125c2754040aedd10"
+          "checkedAt": "2026-12-05T09:00:30.448Z",
+          "datasetSha256": "2f536b4e8c90aa9c9e480333cfdbead6bcc6ed66a26a29298c476803b2318574"
         },
         "manualAudit": {
           "status": "passed",
@@ -1656,7 +1656,7 @@
       "files": [],
       "id": "park",
       "status": "failed",
-      "attemptedAt": "2026-11-05T07:54:34.397Z",
+      "attemptedAt": "2026-12-05T09:00:30.448Z",
       "lastAttempt": {
         "status": "failed",
         "message": "fetch failed"
@@ -1686,10 +1686,10 @@
     "parking": {
       "id": "parking",
       "status": "official",
-      "version": "parking-2026-11-05",
-      "updatedAt": "2026-11-05T07:54:34.398Z",
-      "attemptedAt": "2026-11-05T07:54:34.397Z",
-      "recordCount": 2622,
+      "version": "parking-2026-12-05",
+      "updatedAt": "2026-12-05T09:00:30.449Z",
+      "attemptedAt": "2026-12-05T09:00:30.448Z",
+      "recordCount": 2621,
       "coverage": {
         "cities": [
           "taipei",
@@ -1740,11 +1740,11 @@
         ]
       },
       "downloadUrl": "https://data.taipei/dataset/detail?id=d5c0656b-5250-4179-a491-c94daa56ef2c",
-      "sha256": "e3872fb702dda852c2bbcbc97d6f1da844a49b09f94b606e0af0b9f2ba2497b3",
+      "sha256": "2bc01736bec9b6286123fc8560725a54012c9ed83c219f373c373b3681a41986",
       "matchingRate": null,
       "excluded": {
         "districtMismatch": 26,
-        "invalidCoreFields": 110,
+        "invalidCoreFields": 111,
         "duplicateCoordinate": 2,
         "duplicateId": 7
       },
@@ -1795,14 +1795,14 @@
         "new-taipei/wanli/facilities/parking.geojson",
         "new-taipei/wulai/facilities/parking.geojson"
       ],
-      "metadataCheckedAt": "2026-11-05T07:54:34.397Z",
+      "metadataCheckedAt": "2026-12-05T09:00:30.448Z",
       "validUntil": null,
       "qualityGates": {
         "automated": {
           "status": "passed",
           "adapterVersion": "facilities-v1",
-          "checkedAt": "2026-11-05T07:54:34.397Z",
-          "datasetSha256": "88475566a65c9e3a88104ff5a9a179201173063cb9ad5df09cbb04acaa840643"
+          "checkedAt": "2026-12-05T09:00:30.448Z",
+          "datasetSha256": "8c2e1229f16089c3f6c98c8ddde699dc6de83806be8bcdff40a3680f4bac75f1"
         },
         "manualAudit": {
           "status": "passed",
@@ -1819,9 +1819,9 @@
     "library": {
       "id": "library",
       "status": "official",
-      "version": "library-2026-11-05",
-      "updatedAt": "2026-11-05T08:13:36.665Z",
-      "attemptedAt": "2026-11-05T07:54:34.397Z",
+      "version": "library-2026-12-05",
+      "updatedAt": "2026-12-05T09:18:58.717Z",
+      "attemptedAt": "2026-12-05T09:00:30.448Z",
       "recordCount": 161,
       "coverage": {
         "cities": [
@@ -1873,7 +1873,7 @@
         ]
       },
       "downloadUrl": "https://data.gov.tw/dataset/99567",
-      "sha256": "b435a1f8611636dfc5a32cb3ab8c483c2cf48c918d231524bbfe60b95f1a618b",
+      "sha256": "a8931f907613ab420868856a60cd66b324622eec713b3fc2c835ba473a774391",
       "matchingRate": null,
       "excluded": {},
       "lastAttempt": {
@@ -1923,14 +1923,14 @@
         "new-taipei/wanli/facilities/library.geojson",
         "new-taipei/wulai/facilities/library.geojson"
       ],
-      "metadataCheckedAt": "2026-11-05T07:54:34.397Z",
+      "metadataCheckedAt": "2026-12-05T09:00:30.448Z",
       "validUntil": null,
       "qualityGates": {
         "automated": {
           "status": "passed",
           "adapterVersion": "library-v1",
-          "checkedAt": "2026-11-05T07:54:34.397Z",
-          "datasetSha256": "90edb3f32eb798b5221db050ad06662969ecd740b2f6338e3edbf82617274725"
+          "checkedAt": "2026-12-05T09:00:30.448Z",
+          "datasetSha256": "dd9f67e5e00c872c41063d0a333c161bf995cd12fee7c67b977425e7f6eb1d38"
         },
         "manualAudit": {
           "status": "passed",
