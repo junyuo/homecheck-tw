@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-05T09:19:01.459Z",
+  "generatedAt": "2026-12-06T08:58:13.647Z",
   "sources": {
     "actual-price": {
       "status": "official",
@@ -153,7 +153,7 @@
     "accidents": {
       "status": "official",
       "updatedAt": "2026-07-21T00:56:24.561Z",
-      "attemptedAt": "2026-11-06T07:57:51.609Z",
+      "attemptedAt": "2026-12-06T08:56:32.380Z",
       "lastAttempt": {
         "status": "success",
         "message": "下載、schema 與品質檢查通過"
