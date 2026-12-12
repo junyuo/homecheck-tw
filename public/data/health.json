@@ -1,17 +1,17 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-06T08:58:13.647Z",
+  "generatedAt": "2026-12-12T15:05:53.688Z",
   "sources": {
     "actual-price": {
       "status": "official",
-      "updatedAt": "2026-12-02T21:37:10.661Z",
-      "attemptedAt": "2026-12-02T21:37:10.659Z",
+      "updatedAt": "2026-12-12T14:51:44.394Z",
+      "attemptedAt": "2026-12-12T14:51:44.392Z",
       "lastAttempt": {
         "status": "success",
         "message": "下載、schema 與品質檢查通過"
       },
-      "recordCount": 213977,
-      "matchingRate": 0.9942152753900624
+      "recordCount": 211686,
+      "matchingRate": 0.9941950573449432
     },
     "flood": {
       "status": "failed",
