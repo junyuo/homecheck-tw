@@ -1,7 +1,7 @@
 {
   "schemaVersion": "2.0.0",
-  "dataVersion": "production-2026-12-12",
-  "generatedAt": "2026-12-12T14:51:44.392Z",
+  "dataVersion": "production-2026-12-22",
+  "generatedAt": "2026-12-22T06:46:50.488Z",
   "mode": "production",
   "coverage": {
     "cities": [
@@ -62,9 +62,9 @@
   },
   "sources": {
     "actual-price": {
-      "version": "price-2026-12-12",
-      "updatedAt": "2026-12-12T14:51:44.394Z",
-      "recordCount": 211686,
+      "version": "price-2026-12-22",
+      "updatedAt": "2026-12-22T06:46:50.490Z",
+      "recordCount": 210018,
       "coverage": {
         "cities": [
           "taipei",
@@ -123,15 +123,15 @@
         ]
       },
       "downloadUrl": "https://data.gov.tw/dataset/25119",
-      "sha256": "5c795bde7d7879039958a5bce50c821445865e3be67f5849275b7e7e4bdd38f3",
-      "matchingRate": 0.9941950573449432,
+      "sha256": "a6f5d4afcc6f58519db5dba92398674d4f6d4bffa7091f7c3a46c7c1125d382a",
+      "matchingRate": 0.9942151107744746,
       "excluded": {
-        "nonResidentialTarget": 60281,
-        "unsupportedBuilding": 55124,
-        "outsideWindow": 72779,
-        "invalidCoreFields": 5601,
-        "ambiguousAddress": 92,
-        "unmatchedAddress": 1144,
+        "nonResidentialTarget": 60303,
+        "unsupportedBuilding": 55163,
+        "outsideWindow": 74792,
+        "invalidCoreFields": 5553,
+        "ambiguousAddress": 94,
+        "unmatchedAddress": 1128,
         "outOfBounds": 0
       },
       "files": [
@@ -338,7 +338,6 @@
         "new-taipei/bali/transactions/2025.json",
         "new-taipei/bali/transactions/2026.json",
         "new-taipei/pingxi/transactions/2026.json",
-        "new-taipei/shuangxi/transactions/2021.json",
         "new-taipei/shuangxi/transactions/2022.json",
         "new-taipei/shuangxi/transactions/2023.json",
         "new-taipei/shuangxi/transactions/2024.json",
@@ -367,19 +366,19 @@
       ],
       "id": "actual-price",
       "status": "official",
-      "attemptedAt": "2026-12-12T14:51:44.392Z",
+      "attemptedAt": "2026-12-22T06:46:50.488Z",
       "lastAttempt": {
         "status": "success",
         "message": "下載、schema 與品質檢查通過"
       },
-      "metadataCheckedAt": "2026-12-12T14:51:44.392Z",
+      "metadataCheckedAt": "2026-12-22T06:46:50.488Z",
       "validUntil": null,
       "qualityGates": {
         "automated": {
           "status": "passed",
           "adapterVersion": "price-v1",
-          "checkedAt": "2026-12-12T14:51:44.392Z",
-          "datasetSha256": "c547b109ad776531062b8d6d34c8621f52b515c3f5b8aee2da5d10d413a39c41"
+          "checkedAt": "2026-12-22T06:46:50.488Z",
+          "datasetSha256": "9669d3f49a558d17a6d4c8ab8974135306a89ed51d882c4365b4edbdccc8f53b"
         },
         "manualAudit": {
           "status": "passed",
